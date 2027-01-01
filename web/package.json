@@ -11,7 +11,7 @@
     "ai-context": "npx --yes vite-node@6.0.0 scripts/ai-context.ts"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-mono": "6.0.1",
     "@fontsource/ibm-plex-sans": "5.3.0",
     "maplibre-gl": "6.15.0",
     "pmtiles": "4.5.0"
